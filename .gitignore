@@ -1,0 +1,16 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+
+# raw market data — 15 MB, regenerate with: python python/download_data.py
+data/
+
+# build artifacts — regenerate with: make -C dll all
+dll/*.dll
+dll/mt4/*.dll
+dll/*.dylib
+dll/*.so
+dll/*.o
+dll/test_model
+.DS_Store
